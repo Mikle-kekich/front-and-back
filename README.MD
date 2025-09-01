@@ -4,4 +4,4 @@
 Этот репозиторий является каркасом для будущего веб-приложения.
 
 ## Ссылки
-- [Публичная страница на GitHub Pages](https://Mikle-kekich.github.io/front-and-back/)
+- [Публичная страница на GitHub Pages](https://mikle-kekich.github.io/front-and-back/)
